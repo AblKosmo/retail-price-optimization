@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+statsmodels
+scipy==1.16.3
+requests
